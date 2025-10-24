@@ -1,0 +1,58 @@
+/* 😊 Estilos gerais*/
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    transition: backgroud-color 0.5s, color 0.5s;
+    margin: 0;
+    padding: 0;
+
+}
+
+/* Layout principal*/
+
+main {
+    margin-top: 120px;
+
+}
+
+/* Tema claro */
+
+body.claro{
+    background-color: #f2f2f2;
+    color: black;
+
+}
+
+/* Tema escuro */
+body.escuro {
+    background-color: #121212;
+    color: #f2f2f2;
+
+}
+
+/*  Estilo do titulo */
+
+h1 {
+    transition: color 0.4s;
+}
+
+/* Botão */
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 20px;    
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* Fim */
